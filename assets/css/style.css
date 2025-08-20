@@ -1,0 +1,200 @@
+.header {
+    padding: 30px 50px;
+}
+
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    margin: 0;
+    background-color: #111;
+    color: #fff;
+}
+
+.hero {
+    display: flex;
+    gap: 30px; /* untuk jarak elemen*/
+    padding: 20px 50px;
+    justify-content: center;
+    margin-top: 5px;
+}
+
+.hero-picture img {
+    border-radius: 100%;
+    width: 150px;
+    height: 150px;
+    border-radius: 100%;
+    object-fit: cover;
+    border: 4px solid gray;
+}
+
+.hero-desc button {
+    padding: 10px 20px;
+    background-color: grey;
+    color: black;
+    border-radius: 20px;
+    border: none;
+}
+
+.about-me {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 10px;
+    margin-top: 10px;
+    padding: 40px;
+    background-color: black;
+    color: cyan;
+    border-radius: 8px;
+    margin: 40px;
+}
+
+.about-me:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 10px 20px rgba(3, 89, 237, 0.4); 
+}
+
+.container-flex {
+    display: flex;
+    gap: 20px;
+    justify-content: center;
+    align-items: stretch;
+    padding: 20px;
+    max-width: 1000px;
+    margin: 0 auto;
+}
+
+.skills, .pengalaman {
+    flex: 1;
+    background-color: black;
+    color: cyan;
+    padding: 20px;
+    border-radius: 8px;
+    text-align: center;
+}
+
+.skills h1, .pengalaman h1 {
+    font-size: 1.5rem;
+    margin-top: 0;
+}
+
+.skills p, .pengalaman p {
+    font-size: 1rem;
+    margin: 0;
+}
+
+.skills:hover, .pengalaman:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 10px 20px rgba(5, 84, 220, 0.4); 
+}
+
+.contact {
+    text-align: center;
+    color: white;
+    margin-bottom: 20px;
+}
+
+.contact-button {
+    display: block;
+    width: 80%;
+    margin: 10px auto;
+    padding: 12px;
+    border-radius: 25px;
+    text-align: center;
+    text-decoration: none;
+    font-weight: bold;
+    color: #fff;
+    background-color: #007bff; /* Tombol biru standar */
+    transition: background-color 0.3s ease;
+}
+
+.contact-button:hover {
+    background-color: #0056b3; /* Efek hover biru lebih gelap */
+}
+
+.footer .designer {
+  color: lightblue;
+  font-weight: bold;
+}
+
+.data-diri {
+    display: block;
+    justify-content: space-around;
+    align-items: flex-start;
+    margin-bottom: 20px;
+    padding: 30px;
+    background-color: black;
+    color: cyan;
+    border-radius: 8px;
+    margin: 50px;
+}
+
+.data-diri h2 {
+    margin: 0 0 10px 0;
+    text-align: center;
+}
+
+.data-diri .detail p {
+    margin: 5px 0;
+    text-align: center;
+}
+
+.data-diri:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 10px 20px rgba(3, 89, 237, 0.4); 
+}
+
+.riwayat-pendidikan {
+    display: block;
+    justify-content: space-around;
+    align-items: flex-start;
+    margin-top: 20px;
+    padding: 30px;
+    background-color: black;
+    color: cyan;
+    border-radius: 8px;
+    margin: 50px;
+}
+
+.riwayat-pendidikan:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 10px 20px rgba(3, 89, 237, 0.4); 
+}
+
+footer {
+  background-color: #000;
+  color: white;
+  padding-top: 30px;
+  padding-bottom: 10px;
+}
+
+.social-icons {
+  margin-bottom: 20px;
+  text-align: center;
+}
+
+.social-icons a {
+  color: cyan;
+  font-size: 24px;
+  margin: 0 10px;
+  transition: 0.3s;
+}
+
+.social-icons a:hover {
+  color: #fff;
+}
+
+.footer-bottom {
+  font-size: 14px;
+}
+
+.footer-bottom .designer {
+  color: lightblue;
+  font-weight: bold;
+}
+
+/* untuk responsive di hp */
+@media screen and (max-width: 900px) {
+    .hero {
+        display: block;
+        text-align: center;
+    }
+}
